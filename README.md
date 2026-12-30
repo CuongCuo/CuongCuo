@@ -40,18 +40,6 @@
 | [**Minishell**](https://github.com/CuongCuo/minishell) | Shell mini tự viết, xử lý lệnh và tiến trình trong môi trường Unix | C |
 | [**Cửa cuốn điều khiển**](https://github.com/CuongCuo/roller-door-vhdl) | Thiết kế bộ điều khiển cửa cuốn bằng VHDL | VHDL |
 
-## 📊 Thống kê GitHub
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=CuongCuo&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CuongCuo&layout=compact&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
 
 _"Chỉ cầu không thẹn với lòng, tung hoành thiên hạ."_ ✨
 
